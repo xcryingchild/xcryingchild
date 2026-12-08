@@ -22,7 +22,11 @@
 <a href="https://github.com/swoocket">@swoocket</a>
 <a href="https://github.com/PorphyroRoyal">@PorphyroRoyal</a>
 <a href="https://github.com/themacewielder">@themacewielder</a>
-<a href="https://github.com/100bottlesofglue">@100bottlesofglue</a> i love all of my friends（*＾-＾*）
+<a href="https://github.com/100bottlesofglue">@100bottlesofglue</a> 
+<a href="https://github.com/wemmbus">@wemmbus</a> 
+<a href="https://github.com/odyssial">@odyssial</a> 
+<a href="https://github.com/CloveredFields">@CloveredFields</a> 
+<a href="https://github.com/curiouslatte">@curiouslatte</a> i love all of my friends（*＾-＾*）
 
 </details>
 
