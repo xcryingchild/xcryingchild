@@ -26,7 +26,8 @@
 <a href="https://github.com/wemmbus">@wemmbus</a> 
 <a href="https://github.com/odyssial">@odyssial</a> 
 <a href="https://github.com/CloveredFields">@CloveredFields</a> 
-<a href="https://github.com/curiouslatte">@curiouslatte</a> i love all of my friends（*＾-＾*）
+<a href="https://github.com/curiouslatte">@curiouslatte</a>
+<a href="https://github.com/puplexis">@puplexis</a> i love all of my friends（*＾-＾*）
 
 </details>
 
